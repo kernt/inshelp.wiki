@@ -1,6 +1,5 @@
 Welcome to the ins help wiki!
 
-
 # Configuration for 30 - 50 clients
 
 Source:
@@ -33,5 +32,9 @@ Source:
 
 ## Alternative solutions
 * [openrsm](http://openrsm.sourceforge.net/documentation.html)
+
+
+
+## Describe X to Install
 
 
