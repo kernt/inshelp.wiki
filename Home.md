@@ -28,13 +28,8 @@ Source:
 * msoffice2010
 * scite
 * gimp
-* 
 
 ## Alternative solutions
 * [openrsm](http://openrsm.sourceforge.net/documentation.html)
-
-
-
-## Describe X to Install
 
 
